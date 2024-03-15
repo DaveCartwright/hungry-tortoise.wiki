@@ -1,2 +1,2 @@
-##### Full‐Stack‐App Development Wiki  -  Junior to Mid-level  
+##### Full‐Stack‐App Challenge  -  Junior to Mid-level  
 ##### David Cartwright
