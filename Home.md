@@ -1,6 +1,8 @@
 # Full‐Stack‐App Development Wiki
 
-This wiki will document the design process for the Junior to Mid-Level Full-Stack Application Challenge. View the documents from the side bar for details about: Key decisions, Research undertaken, And general development documentation such as moddeling the DB.
+This wiki will document the design process for the Junior to Mid-Level Full-Stack Application Challenge. View the documents from the side bar for details about: Key decisions, Research undertaken, And general development documentation such as moddeling the DB. 
+
+Wherever possible the documents will link to criteria from the [Skills Map](https://bourneleisureltd-my.sharepoint.com/:w:/r/personal/steve_cresswell_bourne-leisure_co_uk/Documents/Team/1%20Forms%20and%20Process/Skills%20Map.docx?d=w84a95f3f8d7447059c5582e4b071f912&csf=1&web=1&e=47padm) to identify the skills covered.
 
 ## Challenge Set
 
@@ -12,7 +14,7 @@ You can build any application you choose provided it meets the Acceptance Criter
 
 
 ### Acceptance Criteria
-DB ([7.1 Skills Map](https://bourneleisureltd-my.sharepoint.com/:w:/r/personal/steve_cresswell_bourne-leisure_co_uk/Documents/Team/1%20Forms%20and%20Process/Skills%20Map.docx?d=w84a95f3f8d7447059c5582e4b071f912&csf=1&web=1&e=47padm))
+DB 
 - Modelling
 - Use of Indexes
 
