@@ -1,2 +1,2 @@
-[Home](Home)
-[Application Features](App-Features)
+- [Home](Home)
+- [Application Features](App-Features)
