@@ -1,3 +1,3 @@
-- [Full-Stack-App Development Wiki Home](Full---Stack---App-Development-Wiki)
+- [Full-Stack-App Development Wiki Home](Full-Stack-App-Development-Wiki)
 - [Hungry Tortoise](Hungry-Tortoise)
 - [Application Features](App-Features)
