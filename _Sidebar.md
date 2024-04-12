@@ -1,3 +1,3 @@
 - [Home](home)
-- [Hungry Tortoise](1.0-Hungry-Tortoise)
+- [1.0 Hungry Tortoise](1.0-Hungry-Tortoise)
 - [Application Features](App-Features)
