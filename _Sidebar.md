@@ -1,3 +1,3 @@
 - [Home](home)
 - [1.0 Introduction: Hungry Tortoise](1.0-Hungry-Tortoise)
-- [2.0 Discovery: Application Features](2.0-Discovery:-Application-Features)
+- [2.0 Discovery: Application Features](2.0-Discovery-Application-Features)
