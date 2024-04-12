@@ -12,7 +12,7 @@ You can build any application you choose provided it meets the Acceptance Criter
 
 
 ### Acceptance Criteria
-DB 
+**DB** 
 - Modelling
 - Use of Indexes
 
