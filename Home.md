@@ -32,7 +32,7 @@ You can build any application you choose provided it meets the Acceptance Criter
 **Admin App**
 - User management
 - Update + Delete
-- DB record management
+- DB Record management
 
 **Optional/Bonus**
 - Redis (Caching) - Use example of contact preferences
