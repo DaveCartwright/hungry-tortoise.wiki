@@ -31,7 +31,7 @@ You can build any application you choose provided it meets the Acceptance Criter
 
 **Admin App**
 - User management
-- Update + Delete
+- CRUD Operations
 - DB Record management
 
 **Optional/Bonus**
